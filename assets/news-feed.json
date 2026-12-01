@@ -1,61 +1,61 @@
 {
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "items": [
     {
       "source": "GeekNews",
-      "title": "Claude와 내가 왜소행성 후보를 발견했다",
-      "url": "https://news.hada.io/topic?id=38101&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-11-30",
-      "summary": "Claude와 함께 발견한 왜소행성 후보 는 크기 추정치 기준으로 태양, 행성, 위성을 포함한 태양계의 알려진 천체 중 약 50번째, 소행성체 중 약 27번째로 큼 칠레 Rubin Observato…"
+      "title": "Show GN: KoTag Guard - 위인명과 고객명을 구분해 마스킹하는 로컬 한국어 LLM 프록시",
+      "url": "https://news.hada.io/topic?id=38185&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-01",
+      "summary": "최근 채용, 면접 과정을 지켜보면서 \"요즘 면접관들도 지원자 이력서를 검토하거나 질문을 정리할 때 LLM을 꽤 많이 쓰지 않을까?\" 하는 생각이 들었습니다. 그런데 막상 외부 LLM에 이력서를 그대…"
     },
     {
       "source": "GeekNews",
-      "title": "과소평가된 감사할 이유들 VI",
-      "url": "https://news.hada.io/topic?id=38099&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-11-30",
-      "summary": "일상의 안전, 몸의 조절 기능, 의료와 기반 시설처럼 당연하게 여기기 쉬운 조건들 이 감사할 이유가 됨 지루한 표준 모범 사례 를 찾아 합리적인 노력을 들여 따르는 것만으로도 많은 문제에서 좋은 결…"
+      "title": "Advent of Puzzles - 논리 퍼즐 25개로 구성된 어드벤트 캘린더",
+      "url": "https://news.hada.io/topic?id=38184&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-01",
+      "summary": "Advent of Puzzles 는 12월 1일부터 25일까지 매일 하나씩 즐기는 인터랙티브 논리 퍼즐 캘린더임 전체 일정은 25일간 25개 퍼즐 로 구성됨 첫날 퍼즐은 Connect Dots 이며…"
     },
     {
       "source": "GeekNews",
-      "title": "집 안 먼지 속 미세플라스틱",
-      "url": "https://news.hada.io/topic?id=38094&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-11-30",
-      "summary": "네덜란드 위트레흐트와 인근 105가구의 먼지 시료 208개 를 분석한 결과, 도시화 정도와 관계없이 미세플라스틱과 나노플라스틱이 일관되게 높은 수준으로 검출됨 PET 는 시료의 99.5%에서 발견됐…"
+      "title": "논문 작성은 더 이상 능력의 신호가 아니다",
+      "url": "https://news.hada.io/topic?id=38183&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-01",
+      "summary": "AI 에이전트 로 그럴듯한 논문을 작성하기 쉬워지면서, 논문 작성 자체는 더 이상 높은 능력을 보여주는 신호가 되지 못함 Daniel Lemire는 어려운 문제를 연구할 때 그래프, 표, 논의를 갖…"
     },
     {
       "source": "GeekNews",
-      "title": "Google 계정이 차단됐나요?",
-      "url": "https://news.hada.io/topic?id=38093&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-11-30",
-      "summary": "bannedfromgoogle 은 Google 계정이 이미 차단됐거나 미리 대비하려는 사용자를 위해 Gmail, 로그인, 비밀번호, 사진 등 Google 서비스 의존성을 옮기는 단계별 가이드를 제공…"
+      "title": "Show GN: 국내 스타벅스 와이파이 인증창 스킵하고 바로 연결시켜주는 macOS 도구 만들었습니다",
+      "url": "https://news.hada.io/topic?id=38182&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-01",
+      "summary": "안녕하세요 국내 스타벅스 와이파이 인증창 스킵하고 바로 연결시켜주는 macOS 도구 만들었습니다 brew install kecan0406/freepass-wifi/freepass-wifi freep…"
     },
     {
       "source": "GeekNews",
-      "title": "AI가 바꾸는 일터에서 살아남기",
-      "url": "https://news.hada.io/topic?id=38092&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-11-30",
-      "summary": "AI로 반복 업무를 더 싸게 처리할 수 있게 되면, 그 일을 해온 사람은 일감과 수입부터 줄어들 수 있음. 경력을 지키려면 고객이 내 판단을 믿고 결과까지 맡기는 일을 늘려야 함 AI 도입에 따른 …"
+      "title": "트레이딩 주문 UI에서 찾은 위험한 동작 5가지와 고친 방법",
+      "url": "https://news.hada.io/topic?id=38181&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-01",
+      "summary": "트레이딩 화면의 주문 UI를 실제 브로커처럼 써 보며 찾은 문제 정리. 차트는 멀쩡하게 그려지지만 돈이 걸리면 위험한 동작들 기능별 테스트는 모두 통과했고, 문제는 종목 변경·연결 끊김·주문 거절처…"
     },
     {
       "source": "GeekNews",
-      "title": "Hyper Elements - React 컴포넌트로 이메일, 웹페이지, PDF, 이미지를 만드는 라이브러리",
-      "url": "https://news.hada.io/topic?id=38091&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-11-30",
-      "summary": "\" 에이전트를 위한 콘텐츠 엔진 \" : 더 빠르고, 토큰을 적게 쓰고, 하나의 디자인으로 재사용하며, 어떤 에이전트든 사용 가능 영수증/인보이스/랜딩페이지/소셜 카드를 React 컴포넌트로 한 번 …"
+      "title": "Show GN: Unmouse - 마우스 클릭을 대신해주는 MacOS 단축키 유틸",
+      "url": "https://news.hada.io/topic?id=38180&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-01",
+      "summary": "tl;dr: 활성 상태인 창 내에 클릭 가능한 요소들에 라벨을 생성하여, 키보드 단축키 입력으로 마우스 클릭을 대신하게 하는 앱 설치: brew install --cask gincheong/tap/…"
     },
     {
       "source": "GeekNews",
-      "title": "AI보다 잘하는 일이 하나는 있어야 한다",
-      "url": "https://news.hada.io/topic?id=38090&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-11-30",
-      "summary": "AI가 코드를 저렴하게 작성하는 시대에는 같은 일을 AI에 맡겼을 때보다 내가 더 잘할 수 있는 일이 무엇인지 가 엔지니어의 가치를 가름함 고난도 전문 기술만으로 우위를 유지하기는 어려우며, 현재 …"
+      "title": "usb2shell: USB 연결만으로 Linux에서 root 권한 획득",
+      "url": "https://news.hada.io/topic?id=38179&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-01",
+      "summary": "CVE-2026-98232 는 Linux SCSI 코어의 scsi_cdl_enable() 에 있는 스택 범위 초과 취약점으로, 조작된 USB 저장장치를 연결하면 자동 장치 검색 중 발생함 패치하지 …"
     },
     {
       "source": "GeekNews",
-      "title": "Anthropic, 이론적 암호해독에서 중대한 돌파구 달성",
-      "url": "https://news.hada.io/topic?id=38088&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-11-30",
-      "summary": "Andrew Curran은 Anthropic이 이론적 암호해독에서 중대한 진전 을 이뤘으며, 그 결과가 11월 17일 MIT CSAIL의 비공개 워크숍에서 발표됐다고 주장함 근거로 워크숍 일정의 ‘…"
+      "title": "Show GN: HimitsuObfuscator - LLVM 17 기반의 GPL 제약 없는 화이트리스트 방식 C/C++ 난독화 도구",
+      "url": "https://news.hada.io/topic?id=38178&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-01",
+      "summary": "난독화를 지나치게 광범위하게 적용하면 빌드 오류나 예상치 못한 런타임 오류가 발생할 수 있습니다. HimitsuObfuscator는 모든 난독화 패스에 화이트리스트를 적용했습니다. 안전성이 확인된 …"
     }
   ]
 }
