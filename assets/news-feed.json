@@ -1,61 +1,61 @@
 {
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "items": [
     {
       "source": "GeekNews",
-      "title": "Show GN: KoTag Guard - 위인명과 고객명을 구분해 마스킹하는 로컬 한국어 LLM 프록시",
-      "url": "https://news.hada.io/topic?id=38185&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-01",
-      "summary": "최근 채용, 면접 과정을 지켜보면서 \"요즘 면접관들도 지원자 이력서를 검토하거나 질문을 정리할 때 LLM을 꽤 많이 쓰지 않을까?\" 하는 생각이 들었습니다. 그런데 막상 외부 LLM에 이력서를 그대…"
+      "title": "Tecolot - macOS 네이티브 터미널",
+      "url": "https://news.hada.io/topic?id=38250&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-02",
+      "summary": "Tecolot 은 SwiftTerm 기반 터미널 에뮬레이션에 네이티브 macOS 앱을 결합한 오픈 소스 터미널로, 별도 플러그인 계층 없이 현대적인 텍스트, 입력, 그래픽, 셸 프로토콜을 처리함 C…"
     },
     {
       "source": "GeekNews",
-      "title": "Advent of Puzzles - 논리 퍼즐 25개로 구성된 어드벤트 캘린더",
-      "url": "https://news.hada.io/topic?id=38184&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-01",
-      "summary": "Advent of Puzzles 는 12월 1일부터 25일까지 매일 하나씩 즐기는 인터랙티브 논리 퍼즐 캘린더임 전체 일정은 25일간 25개 퍼즐 로 구성됨 첫날 퍼즐은 Connect Dots 이며…"
+      "title": "OpenMono: 오픈 소스 고정폭 글꼴",
+      "url": "https://news.hada.io/topic?id=38249&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-02",
+      "summary": "OpenMono 는 터미널과 편집기부터 앱, 웹, 그래픽까지 사용할 수 있는 무료 고정폭 글꼴로, Anomaly가 OpenCode를 위해 제작함 Iosevka의 맞춤 빌드 이며, 기존 글자 형태 중…"
     },
     {
       "source": "GeekNews",
-      "title": "논문 작성은 더 이상 능력의 신호가 아니다",
-      "url": "https://news.hada.io/topic?id=38183&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-01",
-      "summary": "AI 에이전트 로 그럴듯한 논문을 작성하기 쉬워지면서, 논문 작성 자체는 더 이상 높은 능력을 보여주는 신호가 되지 못함 Daniel Lemire는 어려운 문제를 연구할 때 그래프, 표, 논의를 갖…"
+      "title": "코드 기반 AI 일러스트레이션은 이미지 모델이 만든 이미지보다 더 유용함",
+      "url": "https://news.hada.io/topic?id=38246&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-02",
+      "summary": "AI가 SVG나 HTML/CSS로 그림을 만들면 문구, 글꼴, 배치 같은 요소를 각각 수정할 수 있음. 포스터나 설명용 도표처럼 만든 뒤에도 손볼 일이 많은 작업에 유용함 Gemini 4 Neon으…"
     },
     {
       "source": "GeekNews",
-      "title": "Show GN: 국내 스타벅스 와이파이 인증창 스킵하고 바로 연결시켜주는 macOS 도구 만들었습니다",
-      "url": "https://news.hada.io/topic?id=38182&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-01",
-      "summary": "안녕하세요 국내 스타벅스 와이파이 인증창 스킵하고 바로 연결시켜주는 macOS 도구 만들었습니다 brew install kecan0406/freepass-wifi/freepass-wifi freep…"
+      "title": "Show GN: Blyck - AI가 열려 있는 터미널·SSH·DB 화면을 직접 보고 명령을 실행하는 데스크톱 작업대",
+      "url": "https://news.hada.io/topic?id=38242&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-02",
+      "summary": "Blyck은 터미널·SSH·DB·편집기를 한 창에 두고, AI 채팅(Claude 또는 Codex)이 지금 열려 있는 칸을 직접 읽고 필요한 명령이나 SQL을 실행하는 Windows·macOS 앱입니…"
     },
     {
       "source": "GeekNews",
-      "title": "트레이딩 주문 UI에서 찾은 위험한 동작 5가지와 고친 방법",
-      "url": "https://news.hada.io/topic?id=38181&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-01",
-      "summary": "트레이딩 화면의 주문 UI를 실제 브로커처럼 써 보며 찾은 문제 정리. 차트는 멀쩡하게 그려지지만 돈이 걸리면 위험한 동작들 기능별 테스트는 모두 통과했고, 문제는 종목 변경·연결 끊김·주문 거절처…"
+      "title": "Show GN: Kubeast - 내 권한 안에서만 읽고 바꾸는 AI가 들어간 쿠버네티스 멀티 클러스터 웹 콘솔(Opensource)",
+      "url": "https://news.hada.io/topic?id=38239&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-02",
+      "summary": "Kubeast는 쿠버네티스 클러스터 여러 개를 웹 콘솔 하나에서 보고 관리하는 오픈소스예요. 콘솔 안의 AI 어시스턴트에게 클러스터 상황을 물어볼 수도 있어요. 위 링크의 체험판에서 설치나 가입, …"
     },
     {
       "source": "GeekNews",
-      "title": "Show GN: Unmouse - 마우스 클릭을 대신해주는 MacOS 단축키 유틸",
-      "url": "https://news.hada.io/topic?id=38180&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-01",
-      "summary": "tl;dr: 활성 상태인 창 내에 클릭 가능한 요소들에 라벨을 생성하여, 키보드 단축키 입력으로 마우스 클릭을 대신하게 하는 앱 설치: brew install --cask gincheong/tap/…"
+      "title": "Show GN: Stikeo - AI로 3D 아이콘을 생성하고 배포하는 서비스",
+      "url": "https://news.hada.io/topic?id=38237&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-02",
+      "summary": "토스, 에어비앤비 등 UI 디자인으로 유명한 앱들뿐만 아니라 요즘 출시되는 앱 모두 3D 아이콘 활용을 많이 하고 있다는 걸 알게 되었습니다. 그래서 저도 이런 3D 아이콘을 프로젝트에 넣어보고 싶…"
     },
     {
       "source": "GeekNews",
-      "title": "usb2shell: USB 연결만으로 Linux에서 root 권한 획득",
-      "url": "https://news.hada.io/topic?id=38179&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-01",
-      "summary": "CVE-2026-98232 는 Linux SCSI 코어의 scsi_cdl_enable() 에 있는 스택 범위 초과 취약점으로, 조작된 USB 저장장치를 연결하면 자동 장치 검색 중 발생함 패치하지 …"
+      "title": "보안 취약점이 나올 때마다 비상사태처럼 홍보해야 할까?",
+      "url": "https://news.hada.io/topic?id=38236&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-02",
+      "summary": "AI는 매우 찾기 어렵고 복잡한 취약점을 발견할 수 있지만, 대규모 침해로 이어지기 어려운 취약점 까지 매번 대대적으로 홍보하는 행태에는 절제가 필요함 과도한 취약점 홍보는 방어 담당자의 피로 를 …"
     },
     {
       "source": "GeekNews",
-      "title": "Show GN: HimitsuObfuscator - LLVM 17 기반의 GPL 제약 없는 화이트리스트 방식 C/C++ 난독화 도구",
-      "url": "https://news.hada.io/topic?id=38178&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-01",
-      "summary": "난독화를 지나치게 광범위하게 적용하면 빌드 오류나 예상치 못한 런타임 오류가 발생할 수 있습니다. HimitsuObfuscator는 모든 난독화 패스에 화이트리스트를 적용했습니다. 안전성이 확인된 …"
+      "title": "게이머들의 도움으로 염증성 장 질환과 연관된 세균 확인",
+      "url": "https://news.hada.io/topic?id=38234&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-02",
+      "summary": "UC 샌디에이고와 맥길대 연구진이 게임 플레이 데이터를 활용해 염증성 장질환과 연관된 장내 세균 두 그룹 을 확인함 Borderlands 3의 미니게임 에서 플레이어는 장내 세균의 DNA 조각을 맞…"
     }
   ]
 }
