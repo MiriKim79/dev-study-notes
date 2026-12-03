@@ -1,61 +1,61 @@
 {
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-04",
   "items": [
     {
       "source": "GeekNews",
-      "title": "Tecolot - macOS 네이티브 터미널",
-      "url": "https://news.hada.io/topic?id=38250&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-02",
-      "summary": "Tecolot 은 SwiftTerm 기반 터미널 에뮬레이션에 네이티브 macOS 앱을 결합한 오픈 소스 터미널로, 별도 플러그인 계층 없이 현대적인 텍스트, 입력, 그래픽, 셸 프로토콜을 처리함 C…"
+      "title": "Bayer의 ‘Feed a Bee’ 캠페인, 벌 보호 규제를 막는 데 활용됨",
+      "url": "https://news.hada.io/topic?id=38315&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-04",
+      "summary": "Bayer는 벌 건강을 내세운 수백만 달러 규모 홍보 캠페인 으로 농약에 대한 대중의 우려를 누그러뜨리고 미국의 규제 저지를 지원함 확보된 홍보상 출품 문서에서 컨설턴트들은 6개 주의 “농업 반대 …"
     },
     {
       "source": "GeekNews",
-      "title": "OpenMono: 오픈 소스 고정폭 글꼴",
-      "url": "https://news.hada.io/topic?id=38249&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-02",
-      "summary": "OpenMono 는 터미널과 편집기부터 앱, 웹, 그래픽까지 사용할 수 있는 무료 고정폭 글꼴로, Anomaly가 OpenCode를 위해 제작함 Iosevka의 맞춤 빌드 이며, 기존 글자 형태 중…"
+      "title": "경제에서 노동자에게 돌아가는 몫, 50% 아래로 하락",
+      "url": "https://news.hada.io/topic?id=38314&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-04",
+      "summary": "미국 경제 규모는 계속 커지고 있지만, 노동자에게 돌아가는 소득 비중 은 거의 100년 만에 가장 낮은 수준임 미국 상무부에 따르면 3분기 노동자 소득은 국내총소득의 49.6% 로 하락함 이 통계의…"
     },
     {
       "source": "GeekNews",
-      "title": "코드 기반 AI 일러스트레이션은 이미지 모델이 만든 이미지보다 더 유용함",
-      "url": "https://news.hada.io/topic?id=38246&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-02",
-      "summary": "AI가 SVG나 HTML/CSS로 그림을 만들면 문구, 글꼴, 배치 같은 요소를 각각 수정할 수 있음. 포스터나 설명용 도표처럼 만든 뒤에도 손볼 일이 많은 작업에 유용함 Gemini 4 Neon으…"
+      "title": "Show GN: 코너킵 - QR로 건네고 찍어서 모으는 무료 디지털 명함",
+      "url": "https://news.hada.io/topic?id=38313&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-04",
+      "summary": "명함을 QR이나 링크로 건네고, 받은 종이 명함은 사진으로 찍어 명함첩에 모으는 무료 앱입니다. 이번 주 App Store·Google Play에 출시했고, 웹(cornerkeep.kr)에서도 앱 …"
     },
     {
       "source": "GeekNews",
-      "title": "Show GN: Blyck - AI가 열려 있는 터미널·SSH·DB 화면을 직접 보고 명령을 실행하는 데스크톱 작업대",
-      "url": "https://news.hada.io/topic?id=38242&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-02",
-      "summary": "Blyck은 터미널·SSH·DB·편집기를 한 창에 두고, AI 채팅(Claude 또는 Codex)이 지금 열려 있는 칸을 직접 읽고 필요한 명령이나 SQL을 실행하는 Windows·macOS 앱입니…"
+      "title": "AI 도입은 조직 설계의 문제다",
+      "url": "https://news.hada.io/topic?id=38312&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-04",
+      "summary": "AI 사용 강제보다 조직 구조의 변화 가 중요함. 기존 업무 방식과 책임 배분을 그대로 둔 채 AI만 도입하면, 직원의 자율성과 충돌하거나 병목이 다른 단계로 옮겨갈 수 있음 토큰 사용량이 아니라 …"
     },
     {
       "source": "GeekNews",
-      "title": "Show GN: Kubeast - 내 권한 안에서만 읽고 바꾸는 AI가 들어간 쿠버네티스 멀티 클러스터 웹 콘솔(Opensource)",
-      "url": "https://news.hada.io/topic?id=38239&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-02",
-      "summary": "Kubeast는 쿠버네티스 클러스터 여러 개를 웹 콘솔 하나에서 보고 관리하는 오픈소스예요. 콘솔 안의 AI 어시스턴트에게 클러스터 상황을 물어볼 수도 있어요. 위 링크의 체험판에서 설치나 가입, …"
+      "title": "Cloudflare, 양자내성암호 전면 전환 목표를 2027년으로 앞당겨",
+      "url": "https://news.hada.io/topic?id=38311&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-03",
+      "summary": "Cloudflare가 모든 제품과 내부 인프라의 양자내성 암호 전환 목표를 2029년에서 2027년으로 앞당김 AI로 가속화된 연구 와 자체 위험 분석, 미국 정부 기관의 공동 성명이 일정 단축의 …"
     },
     {
       "source": "GeekNews",
-      "title": "Show GN: Stikeo - AI로 3D 아이콘을 생성하고 배포하는 서비스",
-      "url": "https://news.hada.io/topic?id=38237&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-02",
-      "summary": "토스, 에어비앤비 등 UI 디자인으로 유명한 앱들뿐만 아니라 요즘 출시되는 앱 모두 3D 아이콘 활용을 많이 하고 있다는 걸 알게 되었습니다. 그래서 저도 이런 3D 아이콘을 프로젝트에 넣어보고 싶…"
+      "title": "그만하라. 제발 그만하라: 몇 년 안에 질병을 정복한다는 약속",
+      "url": "https://news.hada.io/topic?id=38310&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-03",
+      "summary": "Anthropic의 Dario Amodei 가 IPO를 앞둔 영상 발표에서 암, 알츠하이머병, 심장병, 정신질환이 10년도 안 돼 과거의 유물 이 될 것이라고 전망함 이런 낙관론은 처음이 아님. M…"
     },
     {
       "source": "GeekNews",
-      "title": "보안 취약점이 나올 때마다 비상사태처럼 홍보해야 할까?",
-      "url": "https://news.hada.io/topic?id=38236&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-02",
-      "summary": "AI는 매우 찾기 어렵고 복잡한 취약점을 발견할 수 있지만, 대규모 침해로 이어지기 어려운 취약점 까지 매번 대대적으로 홍보하는 행태에는 절제가 필요함 과도한 취약점 홍보는 방어 담당자의 피로 를 …"
+      "title": "에이전트 하네스에도 eBPF가 필요하다",
+      "url": "https://news.hada.io/topic?id=38308&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-03",
+      "summary": "ext 는 에이전트가 하네스 코드를 직접 수정하는 대신, 제한된 인터페이스로 실행 정책을 작성하고 검증을 통과한 정책만 적용하는 실험적 시스템임 eBPF식 보호 모델 을 채택해 토큰 집계와 비용 제…"
     },
     {
       "source": "GeekNews",
-      "title": "게이머들의 도움으로 염증성 장 질환과 연관된 세균 확인",
-      "url": "https://news.hada.io/topic?id=38234&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-02",
-      "summary": "UC 샌디에이고와 맥길대 연구진이 게임 플레이 데이터를 활용해 염증성 장질환과 연관된 장내 세균 두 그룹 을 확인함 Borderlands 3의 미니게임 에서 플레이어는 장내 세균의 DNA 조각을 맞…"
+      "title": "Show GN: 내 월급, 어느 정도일까? - 통계청 원자료(17,170명) 기반 월급 통계 웹앱",
+      "url": "https://news.hada.io/topic?id=38307&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-03",
+      "summary": "안녕하세요. 직장인용 월급 통계 및 생활 계산기 웹앱을 만들어서 공유합니다. 인터넷에 흔한 '평균 월급'은 소수 고소득자 때문에 체감보다 높게 나오는 경우가 많아서, 통계청 MDIS의 '경제활동인구…"
     }
   ]
 }
