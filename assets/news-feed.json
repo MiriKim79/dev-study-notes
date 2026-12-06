@@ -1,61 +1,61 @@
 {
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "items": [
     {
       "source": "GeekNews",
-      "title": "secp256k1(Bitcoin의 타원곡선)을 펜 플로터로 그려봤다",
-      "url": "https://news.hada.io/topic?id=38399&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-05",
-      "summary": "타원곡선 시각화 논문을 코드로 구현하고 파이프라인을 재구축해, secp256k1을 펜 플로터로 그리는 앱 을 만듦 Claude Opus 4.6 으로 논문을 읽고 코드를 작성했으며, Blender를 …"
+      "title": "P-256은 아마도 안전하지 않을 것이다",
+      "url": "https://news.hada.io/topic?id=38442&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-06",
+      "summary": "P-256의 보안 강도가 기대했던 128비트보다 크게 낮을 가능성 이 있지만, 이를 설명하는 공개 논문은 없으며 현재 근거는 암시와 간접 전언에 머물러 있음 OpenAI의 암호 해독 관련 연구 자제…"
     },
     {
       "source": "GeekNews",
-      "title": "Show GN: aeon-crypto - Claude의 구조화 격자 공격까지 막는 양자내성 2-adic 암호 스위트 (Rust)",
-      "url": "https://news.hada.io/topic?id=38398&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-05",
-      "summary": "유한체, S-box, RSA/ECC, SHA 없이 2-adic 정수(ℤ₂)와 아이젠슈타인 국소환 위에서 만든 양자내성 암호 스위트입니다. Claude 모델을 활용한 구조화 격자 공격도 막아 냅니다.…"
+      "title": "기업을 위한 코딩 에이전트 보안 가이드",
+      "url": "https://news.hada.io/topic?id=38441&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-06",
+      "summary": "코딩 에이전트 보안은 모델의 위험 판단에만 맡기지 않고, 실행 전 검사와 격리 환경, 중앙 정책을 겹쳐 잘못된 행동의 가능성과 피해 범위 를 함께 줄여야 함 프롬프트 인젝션에 속은 에이전트도 정상 …"
     },
     {
       "source": "GeekNews",
-      "title": "신뢰할 만한 소식통에게 ECC P-256이 깨졌다는 소식을 들었다",
-      "url": "https://news.hada.io/topic?id=38396&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-05",
-      "summary": "Bruce Schneier가 신뢰할 만한 소식통으로부터 ECC P-256이 깨졌다 는 소식을 들었다고 전함. 세부 사항은 알지 못하며, 암호학에서 ‘깨졌다’는 말이 반드시 실제 운영 시스템을 공격할…"
+      "title": "왜 모든 것이 Rust로 옮겨가고 있을까?",
+      "url": "https://news.hada.io/topic?id=38440&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-06",
+      "summary": "Rust 확산은 개발자가 모두 Rust로 전향하는 흐름이라기보다, 기존 언어를 유지하면서 그 코드를 처리하는 도구를 바꾸는 형태 로도 진행 중임 Elian Codes는 코딩 에이전트가 낯선 언어의 …"
     },
     {
       "source": "GeekNews",
-      "title": "libkrun - 프로그램에 microVM 기반 프로세스 격리를 추가하는 라이브러리",
-      "url": "https://news.hada.io/topic?id=38395&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-05",
-      "summary": "애플리케이션에서 가벼운 가상 머신(microVM)을 띄워 프로세스를 별도 커널에서 실행 할 수 있게 하는 동적 라이브러리 가상 머신 모니터(VMM)와 가상 디스크, 파일 공유, 네트워크 등 필요한 …"
+      "title": "RSS는 여전히 잘 작동한다",
+      "url": "https://news.hada.io/topic?id=38438&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-06",
+      "summary": "RSS 생태계 에는 호스팅형 리더와 자체 호스팅 서버, 모바일/데스크톱 앱뿐 아니라 피드 생성, 자동화, 검색, 개발 도구까지 다양한 선택지가 있음 읽기 방식 도 다양함. 시간순 정렬과 추적 없는 …"
     },
     {
       "source": "GeekNews",
-      "title": "트럭 사고로 희귀 도서 훼손, 오클랜드 남성의 미래가 뒤바뀜",
-      "url": "https://news.hada.io/topic?id=38394&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-05",
-      "summary": "희귀 도서상 Todd Pratum의 책 수천 권과 개인 소지품을 운반하던 트럭이 11월 5일 전복 되면서, 도서 판매와 이주 계획이 무너짐 퇴거 위기에 놓인 Pratum은 희귀 도서 1만 3,000…"
+      "title": "1timeio - 비밀번호와 파일을 일회용 링크로 공유하는 오픈소스 도구",
+      "url": "https://news.hada.io/topic?id=38437&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-06",
+      "summary": "비밀번호, API 키, 파일을 암호화한 일회용 링크 로 공유. 보내는 사람과 받는 사람 모두 가입 없이 이용 가능 기본적으로 한 번 열람하거나 다운로드하면 서버에 저장된 사본을 삭제 함 여러 사람에…"
     },
     {
       "source": "GeekNews",
-      "title": "Mistral Crash Dynamics, 일명 Crashtral - 차량 정면충돌을 예측하는 물리 파운데이션 모델",
-      "url": "https://news.hada.io/topic?id=38393&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-05",
-      "summary": "Mistral이 차량의 정면충돌 변형을 수초 내 예측 하는 물리 파운데이션 모델 Crashtral을 초기 프리뷰로 공개함. 오픈 웨이트는 2027년 1월 Hugging Face에 배포할 예정임 차량…"
+      "title": "Anthropic은 자신의 이상에 부응하지 못하고 있다",
+      "url": "https://news.hada.io/topic?id=38436&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-06",
+      "summary": "Anthropic은 초지능이 인류를 멸망시킬 위험을 인정하면서도, 위험을 대중에게 솔직하게 알리고 개발 경쟁 자체를 멈추려는 노력 은 충분히 하지 않는다는 비판을 받음 경쟁사보다 안전하게 개발할 수…"
     },
     {
       "source": "GeekNews",
-      "title": "나는 개발자인가, 그저 구글 검색을 잘하는 사람인가? (2013)",
-      "url": "https://news.hada.io/topic?id=38392&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-05",
-      "summary": "개발자로서 실력을 의심하는 순간에는 익숙한 영역 밖에서의 성장 을 생각할 필요가 있으며, 이런 불안은 혼자만 겪는 일이 아님 잘하고 싶은 일에는 연습 이 필요하며, Code Katas와 Projec…"
+      "title": "ESLint를 Rust로 다시 작성하지 않는 이유는?",
+      "url": "https://news.hada.io/topic?id=38435&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-06",
+      "summary": "ESLint 유지관리자 nzakas는 팀의 작업 여력과 JavaScript 플러그인 생태계를 고려하면 Rust 전면 재작성보다 기존 JavaScript 코드의 성능 개선 이 현실적인 경로라고 판단함…"
     },
     {
       "source": "GeekNews",
-      "title": "FLUX 3.1 Image - 3초 이미지 생성과 정밀 편집을 지원하는 모델",
-      "url": "https://news.hada.io/topic?id=38391&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-05",
-      "summary": "Black Forest Labs가 FLUX 3.1 Image 를 공개함. 대규모 이미지 생성과 편집을 위한 모델로, 1 MP 이미지는 3초, 16 MP 이미지는 15초 미만에 생성함 제3자 Elo …"
+      "title": "애니메이션 고양이가 비밀번호를 생성해 주는 웹사이트",
+      "url": "https://news.hada.io/topic?id=38434&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-06",
+      "summary": "Cat Password 는 고양이가 키보드 위를 걷는다는 아이디어를 구현한 비밀번호 생성기로, 생성 버튼을 누르면 고양이 애니메이션이 재생됨 Web Crypto API 의 암호학적 난수로 브라우저 …"
     }
   ]
 }
