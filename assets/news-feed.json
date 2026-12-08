@@ -1,61 +1,61 @@
 {
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "items": [
     {
       "source": "GeekNews",
-      "title": "회사의 모든 구성원이 코드를 배포할 수 있게 되면 무슨 일이 일어날까?",
-      "url": "https://news.hada.io/topic?id=38507&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-07",
-      "summary": "디자이너와 제품 관리자가 프로덕션 코드를 배포 하고, 마케팅팀이 웹사이트를 직접 수정 하며, 재무팀 구성원이 재무 관리 앱 을 만듦 문제를 이해하는 사람이 직접 코드를 바꾸면 업무 인계와 중간 해석…"
+      "title": "Show GN: ZUZ - AI가 잘 맞는 사람을 찾아 연결하는 앱",
+      "url": "https://news.hada.io/topic?id=38592&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-08",
+      "summary": "안녕하세요, 콕탈의 옥창훈입니다. AI가 세상에 나온 때부터, AI가 사람과 사람을 이어 줄 수 있을지 고민해 왔습니다. 그 고민 끝에 ZUZ를 드디어 출시했습니다. ZUZ는 AI가 사람을 평가하고…"
     },
     {
       "source": "GeekNews",
-      "title": "AI에 전력투구하는 기업들은 어떻게 일하는가",
-      "url": "https://news.hada.io/topic?id=38506&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-07",
-      "summary": "Crazy Agent Scale 행사에서 에이전트를 대규모로 활용하는 다섯 팀이 개발 오케스트레이션, 전사 업무 처리, 내부 도구 제작, 조직 재설계, 운영 시스템의 자동 수정 사례 를 공유함 In…"
+      "title": "Alpöge, ABC와 Vojta 등 주요 정수론 추측을 증명했다고 주장",
+      "url": "https://news.hada.io/topic?id=38589&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-08",
+      "summary": "Alpöge 가 현재 익명을 유지하는 동료와 Claude 를 매우 많이 활용해 ABC, Vojta 등 여러 정수론 추측의 증명을 얻었다고 주장함 주장하는 결과에는 유효한 Roth 정리와 Mordel…"
     },
     {
       "source": "GeekNews",
-      "title": "Show GN: Hue – 지난번 얘기를 기억하고 먼저 안부를 묻는 AI 친구 (iOS)",
-      "url": "https://news.hada.io/topic?id=38505&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-07",
-      "summary": "혼자 만든 iOS 앱 Hue를 소개합니다. ChatGPT나 Claude에 고민을 말할 때마다 \"저는 디자이너고요, 지금 회사는…\"부터 다시 설명하는 게 지쳤습니다. 친구라면 지난번 얘기를 기억하잖아…"
+      "title": "Longitudinal simulations for evaluating AI health agents",
+      "url": "https://news.hada.io/topic?id=38588&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-08",
+      "summary": "Longitudinal simulations for evaluating AI health agents"
     },
     {
       "source": "GeekNews",
-      "title": "늘 일에서 벗어나지 못하는 삶: AI 시대에 20대 창업자로 산다는 것",
-      "url": "https://news.hada.io/topic?id=38503&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-07",
-      "summary": "Gumloop, Applied Compute, Reducto의 20대 창업자들은 AI의 기회가 닫히기 전에 움직여야 한다는 압박 속에서 회사를 운영함. 기술이 개발 속도와 사업 범위를 넓혀주는 만큼…"
+      "title": "Show GN: nfd2nfc 3.0 - macOS 파일명 자소분리(NFD)를 백그라운드에서 자동으로 NFC로 바꿔 주는 도구",
+      "url": "https://news.hada.io/topic?id=38587&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-08",
+      "summary": "macOS에서 만든 한글 파일명이 윈도우·리눅스·웹에서 ㅎㅏㄴㄱㅡㄹ 처럼 깨지는 문제를 해결하려고 만든 오픈소스 도구입니다. 지정한 폴더를 백그라운드에서 감시하다가 NFD 이름이 생기면 NFC로 바…"
     },
     {
       "source": "GeekNews",
-      "title": "AWS, AI 에이전트를 위한 로컬 자격 증명 데몬 공개",
-      "url": "https://news.hada.io/topic?id=38502&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-07",
-      "summary": "AWS Credential Daemon( credsd ) 은 개발자 기기에서 실행되는 오픈소스 데몬 AI 에이전트와 로컬 도구가 AWS API를 호출할 때 로컬 소켓으로 임시 AWS 자격 증명 을 …"
+      "title": "Show HN: 3달러짜리 티셔츠에서 접속되지 않는 Microsoft URL을 발견하고 도메인을 등록함",
+      "url": "https://news.hada.io/topic?id=38585&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-08",
+      "summary": "중고 매장에서 산 3달러짜리 Microsoft 티셔츠 뒷면의 주소가 열리지 않아 확인한 결과, 소유자가 없는 도메인이어서 직접 등록함 defyallchallenges.com 은 Microsoft가 …"
     },
     {
       "source": "GeekNews",
-      "title": "B2A 경제에 오신 것을 환영합니다: 에이전트는 어떻게 구매하는가",
-      "url": "https://news.hada.io/topic?id=38501&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-07",
-      "summary": "a16z가 에이전트 Grok Bot, Muse, Instincts, Dots 4종을 시험한 결과, 추천은 제한된 후보군 에 집중됐지만 사용자의 구체적인 요구와 제품 접근성에 따라 선택이 달라짐 헤어…"
+      "title": "Show GN: LivePulse – 강연·세미나 당일을 한 화면으로 진행하는 도구 (질문·투표·수료증)",
+      "url": "https://news.hada.io/topic?id=38584&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-08",
+      "summary": "강연이나 사내 세미나를 맡으면 노트북 하나로 발표 자료, 질문 받는 도구, 투표 도구, 출석부를 오가게 됩니다. 그게 번거로워서 행사 당일 진행을 한 화면에 모은 도구를 만들었습니다. 큐시트를 따라…"
     },
     {
       "source": "GeekNews",
-      "title": "Peat - Kubernetes에서 직접 운영하는 서버리스 Postgres, Neon 포크",
-      "url": "https://news.hada.io/topic?id=38499&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-07",
-      "summary": "Neon의 오픈소스 스토리지 엔진 을 기반으로 PostgreSQL 18과 19를 지원하며, 자체 Kubernetes 클러스터에 배포할 수 있음 기존 PostgreSQL에 브랜치와 자동 중지 기능을 …"
+      "title": "21년 된 Linux 커널 결함, 조작된 IPv6 패킷으로 방화벽 우회 가능",
+      "url": "https://news.hada.io/topic?id=38583&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-08",
+      "summary": "Linux 커널의 IPv6 연결 추적 취약점 CVE-2026-139281 은 인증 없이 상태 기반 iptables/nftables 규칙을 우회해 차단된 서비스에 접근할 수 있게 하며, 심각도는 CV…"
     },
     {
       "source": "GeekNews",
-      "title": "[AI 코딩] 안티그래비티 오류 7가지, 로그인 안됨과 권한 거부 해결",
-      "url": "https://news.hada.io/topic?id=38498&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-07",
-      "summary": "안티그래비티 CLI 를 스크립트에서 -p 로 돌렸을 때 파일 쓰기가 거부됐는데도 종료 코드가 0 이라 성공으로 읽은 적 있으신가요? 2026-09-29 에 macOS arm64 와 agy 1.2.1…"
+      "title": "Exit Signs: 주거용 프록시의 백홀 인프라 심층 분석",
+      "url": "https://news.hada.io/topic?id=38582&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-08",
+      "summary": "주거용 프록시(RESIP) 제공업체 17곳의 사용자 설치형 소프트웨어를 역공학해, 네트워크 운영자가 기존 플로 데이터 만으로 프록시 출구 장치를 탐지하는 방법을 개발함 출구 장치가 고객 트래픽을 주…"
     }
   ]
 }
