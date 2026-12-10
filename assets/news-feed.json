@@ -1,61 +1,61 @@
 {
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "items": [
     {
       "source": "GeekNews",
-      "title": "Zig, C, Rust, Go: 어떤 작업에 어떤 언어를 쓸까",
-      "url": "https://news.hada.io/topic?id=38653&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-09",
-      "summary": "언어 선택은 기존 프로젝트, 하드웨어 제약, 보안 요구, 유지보수 기간 에 따라 달라짐. Zig를 자주 선택하더라도 모든 작업의 답으로 삼지는 않음 C 는 기존 C 프로젝트에 코드를 추가하거나 대상…"
+      "title": "Neovim 0.13: 다중 커서, Remote-SSH, vim.async",
+      "url": "https://news.hada.io/topic?id=38728&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-10",
+      "summary": "Neovim 0.13 은 실행 중인 인스턴스 연결, 구조화된 비동기 실행, 사용자 동작을 재현하는 다중 커서를 중심으로 편집기와 플러그인 기능을 확장함 :connect 가 Nvim 인스턴스와 Rem…"
     },
     {
       "source": "GeekNews",
-      "title": "GameStop, 매입가보다 낮은 가격에 비트코인 포지션 전량 정리",
-      "url": "https://news.hada.io/topic?id=38652&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-09",
-      "summary": "GameStop 이 2026년 8~10월 분기에 비트코인 매각과 옵션 결제로 보유분을 모두 처분하며, 5억 달러($500m) 규모의 투자 를 2년도 안 돼 종료함 약 3,858개를 3억 2,870만…"
+      "title": "Android에서 iOS 27을 앱으로 실행하기",
+      "url": "https://news.hada.io/topic?id=38727&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-10",
+      "summary": "iDroid 는 Android의 일반 앱 안에서 iOS 펌웨어의 사용자 공간을 실행해 홈 화면까지 구동함. 루팅 없이 launchd, 약 200개 데몬, backboardd와 SpringBoard를…"
     },
     {
       "source": "GeekNews",
-      "title": "Ask GN: ai 사용하실 때(특히 코딩 특화 모델) 가이드를 어떻게, 얼마나 활용하시는지 궁금합니다.",
-      "url": "https://news.hada.io/topic?id=38651&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-09",
-      "summary": "이게...각 개인의 노하우를 묻는 거라서 좀 조심스럽긴 합니다만 다른 분들의 생각이나 대안이 궁금해서 질문 올립니다. 최근에 클로드 코드를 사용하면서 계속 제 머리속에 남는 고민 같은 게 생겼거든요…"
+      "title": "Show GN: 흐름 - 사주 계산·풀이 API (만세력, 운 흐름, 궁합 등)",
+      "url": "https://news.hada.io/topic?id=38726&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-10",
+      "summary": "직접 운영하는 서비스 소개입니다. 흐름(HRUM)은 사주 계산과 풀이를 API로 제공하는 서비스입니다. 만세력, 운 흐름, 궁합, 자미두수, 점성술, 꿈해몽 계산과 AI 사주 리딩을 HTTP로 호출…"
     },
     {
       "source": "GeekNews",
-      "title": "한국어권 Vim 사용자 모임 VIMRC 2026 발표자료 공유",
-      "url": "https://news.hada.io/topic?id=38649&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-09",
-      "summary": "한국어권 Vim 사용자 커뮤니티 vim.kr이 2026년 12월 5일 래블업 오피스에서 연 VIMRC 2026의 발표 영상 6편 올해 주제는 \"Vim 주변의 생태계 / CLI 특집\"으로, 터미널·셸…"
+      "title": "Meta의 Universal Brain Model: 뇌 측정 장치 5종을 하나의 인코더로 처리, 11만 3천 시간 사전학습",
+      "url": "https://news.hada.io/topic?id=38725&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-10",
+      "summary": "Universal Brain Model 은 EEG, MEG, 두개내 EEG, fMRI, fNIRS를 장치별 입력층과 하나의 공통 인코더로 처리하는 뇌 신호 파운데이션 모델임 11만 3천 시간 의 기…"
     },
     {
       "source": "GeekNews",
-      "title": "오래 다니고 싶은 22살 개발자의 네 번째 회사",
-      "url": "https://news.hada.io/topic?id=38648&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-09",
-      "summary": "열아홉에 첫 회사에 들어갔을 때는 한 회사에 10년 넘게 다니고 싶었습니다. 스물두 살인 지금은 네 번째 회사의 첫 출근을 기다리고 있어요. 새 회사를 앞두고 그동안의 일을 돌아봤습니다. 고객사 D…"
+      "title": "오픈 웨이트 AI 모델 공개를 제한할 수 있는 미국 법안 초안 [pdf]",
+      "url": "https://news.hada.io/topic?id=38724&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-10",
+      "summary": "SAFE AI Act 초안은 프런티어 AI 개발사에 연방 최소 안전 기준을 충족하는 안전 프레임워크를 요구하고, 정부 권한 아래 독립적인 평가와 지속적인 검사를 도입하려 함 기본 규제 대상은 누적 …"
     },
     {
       "source": "GeekNews",
-      "title": "업스테이지 Solar Mini 4.5 (34B-A3B) AA 종합점수 24.45점, 150B 이하 최상위권",
-      "url": "https://news.hada.io/topic?id=38646&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-09",
-      "summary": "업스테이지의 34B MoE 모델로, 토큰마다 3B만 활성화해 A100 80GB 한 장(FP8)으로 구동 가능함 Artificial Analysis Intelligence Index v5.0.2에서 …"
+      "title": "Show GN: 브라우저에서 AI 에이전트를 직접 만들어보는 Agent Canvas를 만들었습니다",
+      "url": "https://news.hada.io/topic?id=38722&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-10",
+      "summary": "브라우저는 웹페이지를 보는 것 외에도 자료를 읽고 검색하거나 정보를 비교하고 메일을 작성하는 등 다양한 작업을 처리하는 공간입니다. 이런 작업을 AI 에이전트가 브라우저 안에서 직접 처리할 수 있다…"
     },
     {
       "source": "GeekNews",
-      "title": "OpenAI, AI로 Exchange·SharePoint 공통 취약점의 영향 범위를 분석하고 공동 대응한 사례 공개",
-      "url": "https://news.hada.io/topic?id=38645&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-09",
-      "summary": "Searchlight Cyber 연구원 Adam Kues가 Codex와 OpenAI의 Daybreak 모델을 써서, Microsoft Exchange Server와 SharePoint Server가…"
+      "title": ".NET Framework 취약점으로 인증되지 않은 공격자의 코드 실행 가능",
+      "url": "https://news.hada.io/topic?id=38721&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-10",
+      "summary": "CVE-2026-142748 은 .NET Framework의 ASP.NET 런타임 컴파일 파이프라인에 있는 코드 주입 취약점으로, 인증 없이 조작된 요청 하나만으로 웹 애플리케이션 권한의 코드를 실…"
     },
     {
       "source": "GeekNews",
-      "title": "암호학계의 절박한 호소: 암호 연구에서 LLM 사용을 제한하는 것은 해롭다",
-      "url": "https://news.hada.io/topic?id=38642&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-09",
-      "summary": "AI를 활용한 암호 분석 성과 이후 정부와 AI 기업이 암호 연구용 LLM 접근 제한 을 확대하고 있음. 안전 우려는 정당하지만, 광범위한 제한은 독립적인 공개 암호 연구를 위축시킬 수 있음 암호 …"
+      "title": "Show GN: Simple Issue Tracker - JIRA 대용, 팀과 AI 에이전트가 함께 쓰는 자체 호스팅 이슈 트래커",
+      "url": "https://news.hada.io/topic?id=38720&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-10",
+      "summary": "직접 만들어 쓰고 있는 이슈 트래커입니다. 완전 무료이고, 개인이든 회사든 마음대로 가져다 쓰고 고쳐 쓰셔도 됩니다. 팔지만 마세요. ^^ 써 보는 방법 서버로: 저장소를 받아 docker comp…"
     }
   ]
 }
