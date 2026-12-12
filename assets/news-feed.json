@@ -1,61 +1,61 @@
 {
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "items": [
     {
       "source": "GeekNews",
-      "title": "Romacs: Rust로 구현한 Emacs, 180배 빨라지고 마침내 멀티스레드 지원",
-      "url": "https://news.hada.io/topic?id=38801&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-11",
-      "summary": "Romacs 0.1.0 은 코드 편집, 웹, PDF, 메일, 터미널, 노트, 에이전트 조율을 하나의 프로그래밍 가능한 환경으로 통합하려는 Rust 기반 Emacs Lisp 머신임 Rust 기반 버퍼…"
+      "title": "외교관은 세계를 어떻게 바라보는가",
+      "url": "https://news.hada.io/topic?id=38848&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-12",
+      "summary": "미국 외교 조직은 최선의 상태에서 분산된 사실 확인 체계 로 작동하며, 극적인 이야기보다 작고 정확한 정보 갱신으로 세계에 대한 판단을 다듬음 외교관은 현지 실무자와 비공개 정보원, 대리 지표를 활…"
     },
     {
       "source": "GeekNews",
-      "title": "당신의 아들은 오픈소스 AI 해커인가요?",
-      "url": "https://news.hada.io/topic?id=38800&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-11",
-      "summary": "자녀가 AI를 직접 내려받아 실행하자 컴퓨터를 압수하는 아버지의 이야기를 통해, 기업이 승인한 AI만 안전하다는 태도를 풍자 하는 허구의 글임 제공업체 변경, 로컬 실행 프로그램 설치, GPU 구매…"
+      "title": "Skiva - 아이들을 위해 직접 만든 레트로 게임 콘솔",
+      "url": "https://news.hada.io/topic?id=38846&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-12",
+      "summary": "Skiva 는 NFC 태그를 넣은 3D 프린트 미니 레코드로 게임을 선택하고, 캐릭터 토큰으로 아이별 프로필을 불러오는 자작 레트로 콘솔임 아이마다 일일 플레이 시간과 저장 상태 를 따로 관리하며,…"
     },
     {
       "source": "GeekNews",
-      "title": "Show GN: 명령어를 입력해서 읽는 터미널 모바일 청첩장 (테마 6종, 오픈소스)",
-      "url": "https://news.hada.io/topic?id=38799&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-11",
-      "summary": "결혼 준비하면서 직접 만든 모바일 청첩장을 오픈소스로 풀었습니다. 메인은 터미널 버전입니다. 하객이 help, info, dday, gallery, location 같은 명령어를 입력해서 청첩장을 …"
+      "title": "터미널용 코딩 에이전트 Crush 1.0 출시",
+      "url": "https://news.hada.io/topic?id=38845&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-12",
+      "summary": "Crush 는 원하는 AI 모델을 연결해 터미널에서 코드 수정과 명령 실행을 맡길 수 있는 코딩 에이전트임. 1.0에서는 사용자와 에이전트가 키보드 제어권을 주고받는 대화형 터미널 을 추가함 긴 세…"
     },
     {
       "source": "GeekNews",
-      "title": "AI가 암호를 깼다는 소식, 어떤 암호가 왜 위험한지 톺아보기",
-      "url": "https://news.hada.io/topic?id=38798&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-11",
-      "summary": "11/30–12/5 사이 Anthropic 격자 논문, NSA의 포스트 양자 암호(PQC) 즉시 전환 권고, Anthropic·OpenAI의 미공개 약점 공동 성명이 이어지며 \"AI가 암호를 깼다\"…"
+      "title": "Cosmopolitan Libc 5.0 출시 - C/C++ 표준 호환성과 Windows 지원 개선",
+      "url": "https://news.hada.io/topic?id=38844&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-12",
+      "summary": "C/C++ 프로그램을 한 번 빌드해 Linux, macOS, Windows, BSD 등에서 같은 실행 파일로 실행 할 수 있는 Cosmopolitan Libc 5.0이 출시됨. 표준 호환성과 메모리…"
     },
     {
       "source": "GeekNews",
-      "title": "x86-64 레벨은 실제 하드웨어와 맞지 않음",
-      "url": "https://news.hada.io/topic?id=38797&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-11",
-      "summary": "x86-64 마이크로아키텍처 레벨 은 바이너리의 명령어 요구 조건을 간단히 나타내지만, 실제 프로세서의 기능 구성과 맞지 않아 활용 가능한 명령어를 놓침 v3 는 Haswell에 대응하는 수준이지만…"
+      "title": "과학 논문에서 보고되지 않은 난수 생성 탐지하기",
+      "url": "https://news.hada.io/topic?id=38843&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-12",
+      "summary": "과학 논문의 표, 보충 데이터, PDF 벡터 그래픽을 난수 생성기(RNG)의 출력과 대조 해, 실측값처럼 제시됐지만 난수로 재현되는 데이터를 찾는 대규모 검사가 진행됨 Blacklight는 의심 논…"
     },
     {
       "source": "GeekNews",
-      "title": "Show GN: STAFF AI MES - 말로 묻고 시키는 제조 공장용 업종별 MES 시연",
-      "url": "https://news.hada.io/topic?id=38796&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-11",
-      "summary": "우정소프트웨어(충남 천안)에서 직접 만든 제조 공장용 MES의 웹 시연입니다. 위 주소를 열면 박스 공장 화면이 나오고, 가입이나 이메일 입력 없이 바로 눌러 볼 수 있습니다. 무엇인가 수주, 생산…"
+      "title": "Portable Markdown - PDF의 대안",
+      "url": "https://news.hada.io/topic?id=38842&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-12",
+      "summary": "Portable Markdown 은 Markdown 본문과 스타일, 폰트, 이미지를 하나의 .pmd 텍스트 파일에 담는 문서 형식으로, 어떤 편집기에서도 열 수 있음 페이지 배치 규칙 이 형식에 포…"
     },
     {
       "source": "GeekNews",
-      "title": "미 하원 법안 2건, KYC 확인과 가중치 공개 금지로 오픈웨이트 AI 겨냥",
-      "url": "https://news.hada.io/topic?id=38795&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-11",
-      "summary": "미 하원에서 추진 중인 초당적 법안 TRACE Act 와 SAFE AI Act 가 각각 중국발 AI 다운로드의 신원 확인과 미국 내 모델 가중치 공개를 제한할 수 있다는 비판을 받음 TRACE Ac…"
+      "title": "GPT-6.3 Astra, AA 평가에서 Claude Fable 5.2보다 1점 낮고 과제당 비용은 약 4분의 1",
+      "url": "https://news.hada.io/topic?id=38840&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-12",
+      "summary": "GPT-6.3 Astra 가 최대 추론 노력(max) 설정에서 Artificial Analysis Intelligence Index 64점으로 2위 를 기록함. Claude Fable 5.2보다 1…"
     },
     {
       "source": "GeekNews",
-      "title": "코드를 시각화하면 큰 도움이 됨",
-      "url": "https://news.hada.io/topic?id=38794&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-11",
-      "summary": "LLM의 장황한 코드 설명과 과도하게 상세한 아티팩트 대신, atlas 로 구성 요소와 관계를 시각화해 저장소 구조를 이해함 시각화는 시스템 사용자, 주요 앱, 외부 서비스를 컨테이너 로 나타내고,…"
+      "title": "AI 네이티브 기업에 ‘괴짜 발명가’가 필요한 이유",
+      "url": "https://news.hada.io/topic?id=38839&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-12",
+      "summary": "AI 네이티브 기업이 채용할 만한 사람 중에는 5년 전이라면 대부분의 면접에서 떨어졌을 사람 도 있음 엉뚱한 아이디어를 한꺼번에 벌이고, 끝내지 못한 프로젝트도 수두룩한 사람 AI 덕분에 엔지니어와…"
     }
   ]
 }
