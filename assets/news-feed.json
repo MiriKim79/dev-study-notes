@@ -1,61 +1,61 @@
 {
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "items": [
     {
       "source": "GeekNews",
-      "title": "Google 데스크톱 검색, 이제 31번째 결과부터 로그인 필수",
-      "url": "https://news.hada.io/topic?id=39193&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-18",
-      "summary": "로그아웃 상태로 검색 결과 4페이지 에 접근하면 Google이 사람인지 확인하기 위해 로그인을 요구하며, 모바일 검색에는 영향이 없음 로그인 없이 검색 결과를 수집하는 SEO 순위 추적 도구 는 상…"
+      "title": "Signal의 보안을 기계어 수준에서 정형 검증하기",
+      "url": "https://news.hada.io/topic?id=39262&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-19",
+      "summary": "Google DeepMind의 AlphaProof Code 가 Signal 프로토콜의 참조 구현체인 libsignal을 수정 없이 컴파일한 기계어가 주요 정확성 및 보안 요구사항을 만족함을 증명함 …"
     },
     {
       "source": "GeekNews",
-      "title": "엡스타인 파일 속 파쇄 문서 복원하기",
-      "url": "https://news.hada.io/topic?id=39192&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-18",
-      "summary": "FBI가 제프리 엡스타인의 개인 섬에서 수거한 파쇄 문서의 스캔본 109쪽을 GPT-6.3 Astra 로 재조립해 전체 종이 조각의 89.7% 를 배치함 FBI는 앞서 Matchmaker 소프트웨어…"
+      "title": "Mathocalypse Tracker - 수학 난제 100개의 해결 현황과 AI 기여도를 추적하는 서비스",
+      "url": "https://news.hada.io/topic?id=39261&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-19",
+      "summary": "2026년 1월 기준 가장 많이 연구된 수학 난제 100개 중 41개에 증명 공개일이 기록됐으며, 이 중 40개에 AI가 관여함 리만 가설 , 지수 시간 가설, abc 추측, 나비에-스토크스 방정식…"
     },
     {
       "source": "GeekNews",
-      "title": "Mistral 5 Nano와 Flash - 자체 인프라에서 실행할 수 있는 오픈 웨이트 AI 모델 프리뷰 공개",
-      "url": "https://news.hada.io/topic?id=39191&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-18",
-      "summary": "Mistral이 NVIDIA, Nemotron Coalition과 공동 개발한 Mistral 5 Nano와 Flash 를 공개함. 기존 최상위 오픈 모델보다 적은 매개변수로 두 모델 모두 Artif…"
+      "title": "캐나다 C-22 법안으로 축적될 데이터, 정부가 자체 위협 평가에서 경고한 바로 그 공격 표적",
+      "url": "https://news.hada.io/topic?id=39260&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-19",
+      "summary": "캐나다에서 국왕 재가를 받은 C-22 법안 은 정부가 서비스 제공업체에 수백만 명의 메타데이터를 최대 6개월간 보관 하도록 명령할 수 있게 함 보관 대상에는 사업자가 현재 수집하지 않는 휴대전화와 …"
     },
     {
       "source": "GeekNews",
-      "title": "Claude Conjectures - Claude와 과학자들이 함께 발굴한 생물학 연구 아이디어 수백 건을 담은 공개 카...",
-      "url": "https://news.hada.io/topic?id=39190&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-18",
-      "summary": "Anthropic이 두 달간 Claude 에이전트와 공개 유전체 데이터를 분석해 찾아낸 잠재적 발견 수만 건 중 유망한 수백 건을 선별해 공개함 수천 개의 에이전트 가 자율적으로 역할을 나눠 탐색하…"
+      "title": "JPEG 라이브러리 libjpeg-turbo의 미래",
+      "url": "https://news.hada.io/topic?id=39259&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-19",
+      "summary": "AI로 버그 보고가 최소 10배 늘어나면서 유지보수 비용을 감당할 수 없게 된 libjpeg-turbo가 최소 2028년까지 신규 기능 개발을 동결 함 버그 발견과 보고는 빨라졌지만 검증에는 여전히…"
     },
     {
       "source": "GeekNews",
-      "title": "Google, Gemini 약관 위반이 의심된다며 우리 GCP 프로젝트 전체 정지",
-      "url": "https://news.hada.io/topic?id=39189&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-18",
-      "summary": "Google이 구체적인 위반 행위를 밝히지 않은 채 Canarics의 GCP 프로젝트 전체 를 정지하면서 Gemini뿐 아니라 데이터베이스, 로그인, 웹사이트, 비밀 키까지 접근이 차단됨 주차장 차…"
+      "title": "Ask HN: 크리스마스 연휴에 사이버 공격이 폭증할까 봐 걱정되는 분 있나요?",
+      "url": "https://news.hada.io/topic?id=39258&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-19",
+      "summary": "사이버 공격 규모를 사실상 무한히 키울 수 있는 첫 크리스마스처럼 느껴짐 대부분의 서구 국가에서 보안팀이 연휴 동안 최소 인력 으로 운영됨 국가 차원의 공격자나 일반 사이버 범죄자들이 연휴를 틈타 …"
     },
     {
       "source": "GeekNews",
-      "title": "Spotify, 아티스트에게 돈을 주지 않고 음악을 유통하는 곳이 또 있다는 사실에 충격",
-      "url": "https://news.hada.io/topic?id=39188&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-18",
-      "summary": "Spotify, 아티스트에게 돈을 주지 않고 음악을 유통하는 곳이 또 있다는 사실에 충격"
+      "title": "영국 국세청, 해킹으로 850만 명의 개인정보를 도난당하고도 당사자에게 알리지 않아",
+      "url": "https://news.hada.io/topic?id=39257&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-19",
+      "summary": "영국 국세청(HMRC)은 2017년 공개된 Oracle WebLogic 취약점 을 뒤늦게 발견하고도 데이터센터 이전이 임박했다는 이유로 패치하지 않았고, 5개월 뒤 공격자가 이를 악용해 침입함 공격…"
     },
     {
       "source": "GeekNews",
-      "title": "Mistral 5 Flash와 Nano 출시, Flash는 100만 토큰 컨텍스트 지원",
-      "url": "https://news.hada.io/topic?id=39187&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-18",
-      "summary": "Mistral AI가 자사 API에 Mistral 5 Flash 와 Mistral 5 Nano 모델을 추가함 Flash는 100만 토큰 컨텍스트 윈도우 를 갖추고 도구 사용과 이미지 입력을 지원함 …"
+      "title": "Ask HN: HN에도 자체 /meet 페이지가 있어야 할까요?",
+      "url": "https://news.hada.io/topic?id=39256&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-19",
+      "summary": "meet.hn 이 다시 주목받으면서 제작자가 HN 자체에 /meet 페이지를 추가하는 방안을 다시 논의하길 원함 2024년 9월에 dang 에게 문의했을 당시 장기적으로는 이 아이디어에 열려 있다는…"
     },
     {
       "source": "GeekNews",
-      "title": "Xorg-Server 26.1.0 - 5년 만의 메이저 릴리스, XQuartz에 X11 창 접근성 지원 추가",
-      "url": "https://news.hada.io/topic?id=39186&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-18",
-      "summary": "X.Org X 서버 26.1.0 이 출시됐으며, Xorg, Xephyr, Xnest, Xvfb, Xwin, XQuartz가 포함되고 Xwayland는 제외됨 macOS용 XQuartz 에서 접근성 …"
+      "title": "Contabo가 털렸다. 피해가 얼마나 크냐고? Contabo도 그게 궁금하다",
+      "url": "https://news.hada.io/topic?id=39255&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-19",
+      "summary": "호스팅 업체 Contabo가 시스템 침입을 탐지한 지 33일 만에 한 고객에게 공격자가 고객의 서버 2대에 접근했을 가능성을 배제할 수 없다고 통보함 포렌식 조사 완료 를 선언한 지 3주 뒤 공격자…"
     }
   ]
 }
