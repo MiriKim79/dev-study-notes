@@ -1,61 +1,61 @@
 {
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "items": [
     {
       "source": "GeekNews",
-      "title": "이제 Claude를 떠날 때다",
-      "url": "https://news.hada.io/topic?id=39326&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-20",
-      "summary": "Yann LeCun 이 X에서 Claude를 떠날 때라는 말에 동의함 게시물에서 @alexocheema 를 태그함 “ Time to declaude ”라는 문구를 인용함 여기서 declaude 는 …"
+      "title": "Muse Video 2 - 소리가 있는 영상을 생성하고 편집하는 Meta의 AI 모델",
+      "url": "https://news.hada.io/topic?id=39380&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-21",
+      "summary": "Muse Video 2 는 텍스트와 참조 이미지, 영상, 오디오를 입력받아 소리가 포함된 영상을 생성함 720p 해상도 로 4~30초 길이의 영상을 만들 수 있으며, 21:9부터 9:16까지 6가지…"
     },
     {
       "source": "GeekNews",
-      "title": "1Password, 가짜 채용 면접으로 인한 보안 침해 이후 사내 Linux 기기 사용 중단 예정",
-      "url": "https://news.hada.io/topic?id=39325&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-20",
-      "summary": "1Password 개발자가 가짜 채용 담당자에게 받은 악성 코딩 과제 를 개인 컴퓨터에서 실행한 뒤, 고객 데이터와 비공개 소스 코드가 유출됨 공격자는 기존 SSH 연결 을 통해 개인 컴퓨터에서 필…"
+      "title": "macOS에 17년간 숨어 있던 버그",
+      "url": "https://news.hada.io/topic?id=39379&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-21",
+      "summary": "macOS의 install -C 명령이 기존 HFS 압축 파일의 내용을 변경하지 않고도 파일을 0바이트로 보이게 만드는 버그 가 발견됨 원본과 대상 파일의 내용이 같아도 파일 플래그를 복사하면서 U…"
     },
     {
       "source": "GeekNews",
-      "title": "Tell HN: LinkedIn이 Premium을 팔려고 사기 수법까지 쓰고 있습니다",
-      "url": "https://news.hada.io/topic?id=39324&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-20",
-      "summary": "LinkedIn에서 서비스 요청 알림 을 받은 지 약 10분 만에 Premium 최상위 요금제 를 결제했는데, 결제 직후 요청 목록이 텅 비었음 최근 LinkedIn은 서비스 요청 목록 을 Prem…"
+      "title": "Show GN: ggrep - Go 1.27 SIMD와 Lazy DFA로 만든 ripgrep 호환 검색 엔진 &amp; regexp 가속 라이브러리",
+      "url": "https://news.hada.io/topic?id=39378&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-21",
+      "summary": "코딩 에이전트는 보통 같은 코드베이스에서 검색을 수십 번씩 반복하는데, 기존 grep이나 rg는 실행할 때마다 매번 전체 파일을 처음부터 다시 읽습니다. 충분히 최적화한 정규식 엔진 위에 가벼운 인…"
     },
     {
       "source": "GeekNews",
-      "title": "학술대회는 과부하에 걸렸고 동료 심사는 망가졌다",
-      "url": "https://news.hada.io/topic?id=39323&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-20",
-      "summary": "컴퓨터 과학 학술대회는 연구의 타당성 검증, 연구자 멘토링, 실적 평가, 발표 기회 배분 을 한 번의 논문 채택 결정으로 처리해 동료 심사에 과도한 부담을 지우고 있음 논문 수로 연구자를 평가하는 …"
+      "title": "Google, 더 많은 검색 결과를 보려면 로그인이 필요하다고 확인",
+      "url": "https://news.hada.io/topic?id=39377&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-21",
+      "summary": "Google 검색 결과는 세 번째 페이지 까지 계정 없이 볼 수 있지만, 다음 페이지로 넘어가려면 Google 계정으로 로그인 해야 함 Google은 대규모 자동 스크래핑 을 비롯한 스팸과 서비스 …"
     },
     {
       "source": "GeekNews",
-      "title": "Google에서 AI 해석 가능성 팀을 3년간 이끌고 오늘 사임했습니다",
-      "url": "https://news.hada.io/topic?id=39322&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-20",
-      "summary": "Google에서 사임한 Neel Nanda 는 AI 발전 속도 가 지나치게 빠르다고 판단함 현재 추세로는 AI 안전성과 해석 가능성 문제를 제때 해결하기 어렵다고 봄 AI 개발 속도 를 늦추는 일이…"
+      "title": "Show HN: 구독 해지 바로가기 51개와 환불 분쟁 대응 문구를 모은 공개 목록",
+      "url": "https://news.hada.io/topic?id=39376&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-21",
+      "summary": "Cancel-Without-Pain 은 구독 서비스, 통신사, 헬스장, 항공사, 은행 등의 해지 경로와 환불 규정을 정리한 오픈소스 소비자 가이드임 여러 단계에 숨겨진 해지 메뉴나 권한이 제한된 챗…"
     },
     {
       "source": "GeekNews",
-      "title": "YouTube에 따르면 자신이 소유한 미디어를 직접 호스팅하는 건 유해하다 (2025)",
-      "url": "https://news.hada.io/topic?id=39321&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-20",
-      "summary": "YouTube가 Raspberry Pi 5에서 LibreELEC 으로 4K 재생을 시연한 영상을 ‘위험하거나 유해한 콘텐츠’로 분류해 삭제함 삭제 사유는 유료 콘텐츠에 무단 또는 무료로 접근하는 방…"
+      "title": "모든 사용자의 Gemini 채팅 제목을 실시간 피드로 받아봤다",
+      "url": "https://news.hada.io/topic?id=39375&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-21",
+      "summary": "Gemini의 작업 상태 알림을 통해 다른 사용자의 채팅 제목과 대화 ID 를 실시간으로 받을 수 있었으며, Google 계정이나 상대방의 사용자 ID조차 필요하지 않았음 Google의 알림 서비스…"
     },
     {
       "source": "GeekNews",
-      "title": "Tell HN: Opus 5.5가 ‘생물학과 조금이라도 관련된’ 코드 작업을 전부 거부합니다",
-      "url": "https://news.hada.io/topic?id=39320&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-20",
-      "summary": "며칠 전부터 Opus 5.5 가 내 생물학 연구용 머신러닝 코드 작업을 전부 거부하고, 안전장치가 세션을 차단했다는 메시지와 Details: [bio] 만 표시함 소속 연구팀은 인간 혈액 세포 를 …"
+      "title": "Ask HN: AI의 미래는 어떨까요?",
+      "url": "https://news.hada.io/topic?id=39374&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-21",
+      "summary": "AI가 이미 모든 소프트웨어 업무 를 매우 잘 해내고 있다고 봄 AI가 수많은 스타트업 까지 집어삼키고 있다고 느낌 이런 상황에서 앞으로의 변화에 대한 현실적인 전망 이 궁금함 앞으로는 무엇이 경쟁…"
     },
     {
       "source": "GeekNews",
-      "title": "Show GN: Insightshub - OpenDART, SEC, 한국은행 데이터를 한 화면에서 보는 주식/경제 대시보드",
-      "url": "https://news.hada.io/topic?id=39319&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-20",
-      "summary": "Insightshub는 여러 매체의 경제 뉴스를 같은 이슈끼리 묶어서, 요약과 호재 요인, 악재 요인, 관련 종목을 보여주는 웹 서비스입니다. 가입 없이 https://insightshub.app …"
+      "title": "블루베리를 먹으면 인지 기능과 관련된 뇌 영역의 혈류가 증가함",
+      "url": "https://news.hada.io/topic?id=39373&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-21",
+      "summary": "캔자스대 의료센터 임상시험에서 블루베리를 매일 섭취한 고령자는 위약군보다 실행 기능과 인지 조절에 관여하는 전대상피질의 혈류 가 유의하게 증가함 65~89세 성인 60명이 완료한 이중맹검 임상시험 …"
     }
   ]
 }
