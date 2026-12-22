@@ -1,61 +1,61 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "items": [
     {
       "source": "GeekNews",
-      "title": "Muse Video 2 - 소리가 있는 영상을 생성하고 편집하는 Meta의 AI 모델",
-      "url": "https://news.hada.io/topic?id=39380&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-21",
-      "summary": "Muse Video 2 는 텍스트와 참조 이미지, 영상, 오디오를 입력받아 소리가 포함된 영상을 생성함 720p 해상도 로 4~30초 길이의 영상을 만들 수 있으며, 21:9부터 9:16까지 6가지…"
+      "title": "a16z의 2027년 빅 아이디어 46가지",
+      "url": "https://news.hada.io/topic?id=39472&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-22",
+      "summary": "벤처캐피털 a16z의 투자·운영 파트너 49명이 2027년에 창업자들이 풀 만한 문제를 꼽아 6개 주제, 46개의 빅 아이디어 로 정리 AI가 칩과 기계 부품의 설계안을 빠르게 검증할수록, 시제품을…"
     },
     {
       "source": "GeekNews",
-      "title": "macOS에 17년간 숨어 있던 버그",
-      "url": "https://news.hada.io/topic?id=39379&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-21",
-      "summary": "macOS의 install -C 명령이 기존 HFS 압축 파일의 내용을 변경하지 않고도 파일을 0바이트로 보이게 만드는 버그 가 발견됨 원본과 대상 파일의 내용이 같아도 파일 플래그를 복사하면서 U…"
+      "title": "2027년 데이터 엔지니어링 전망 - AI 에이전트가 데이터를 읽고 직접 행동하는 시대",
+      "url": "https://news.hada.io/topic?id=39471&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-22",
+      "summary": "AI 에이전트 가 기업 데이터의 주요 사용자가 되면서 2027년에는 정해진 시간에 데이터를 일괄 처리하던 시스템이 변경이 생길 때마다 최신 상태를 유지하는 구조 로 바뀔 것 고객의 구매 의도를 파악…"
     },
     {
       "source": "GeekNews",
-      "title": "Show GN: ggrep - Go 1.27 SIMD와 Lazy DFA로 만든 ripgrep 호환 검색 엔진 &amp; regexp 가속 라이브러리",
-      "url": "https://news.hada.io/topic?id=39378&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-21",
-      "summary": "코딩 에이전트는 보통 같은 코드베이스에서 검색을 수십 번씩 반복하는데, 기존 grep이나 rg는 실행할 때마다 매번 전체 파일을 처음부터 다시 읽습니다. 충분히 최적화한 정규식 엔진 위에 가벼운 인…"
+      "title": "스콧 갤러웨이의 2027년 전망 - AI 쇼핑 에이전트는 과대평가됐고, 이미 지은 데이터센터가 가장 귀하다",
+      "url": "https://news.hada.io/topic?id=39470&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-22",
+      "summary": "스콧 갤러웨이가 2027년 기술 업계에서 가장 값진 자산으로 이미 가동 중인 데이터센터 를 꼽음 북미 주요 시장의 데이터센터 공급이 1년 새 약 34% 늘어도 공실률은 1.4% 까지 떨어졌고, 신규…"
     },
     {
       "source": "GeekNews",
-      "title": "Google, 더 많은 검색 결과를 보려면 로그인이 필요하다고 확인",
-      "url": "https://news.hada.io/topic?id=39377&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-21",
-      "summary": "Google 검색 결과는 세 번째 페이지 까지 계정 없이 볼 수 있지만, 다음 페이지로 넘어가려면 Google 계정으로 로그인 해야 함 Google은 대규모 자동 스크래핑 을 비롯한 스팸과 서비스 …"
+      "title": "Starship 16차 비행, 부스터와 상단 우주선 모두 발사탑에서 회수 시도",
+      "url": "https://news.hada.io/topic?id=39469&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-22",
+      "summary": "SpaceX가 Starship 16차 비행에서 Super Heavy 부스터와 Starship 상단 우주선을 모두 발사탑에서 붙잡아 궤도 발사체 최초의 완전 회수 에 도전함 비행 계획상 부스터는 이륙…"
     },
     {
       "source": "GeekNews",
-      "title": "Show HN: 구독 해지 바로가기 51개와 환불 분쟁 대응 문구를 모은 공개 목록",
-      "url": "https://news.hada.io/topic?id=39376&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-21",
-      "summary": "Cancel-Without-Pain 은 구독 서비스, 통신사, 헬스장, 항공사, 은행 등의 해지 경로와 환불 규정을 정리한 오픈소스 소비자 가이드임 여러 단계에 숨겨진 해지 메뉴나 권한이 제한된 챗…"
+      "title": "Clef-2 - Qwen4 기반으로 추론 성능을 강화한 Cloudflare의 오픈소스 의사결정 모델",
+      "url": "https://news.hada.io/topic?id=39468&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-22",
+      "summary": "Cloudflare가 기존 Clef의 기반 모델을 Qwen3.8-27B에서 Qwen4-35B-A3B로 교체 하고 모델 가중치와 추론 코드를 공개 텍스트, JSON, 이미지, 동영상을 입력받아 별도의…"
     },
     {
       "source": "GeekNews",
-      "title": "모든 사용자의 Gemini 채팅 제목을 실시간 피드로 받아봤다",
-      "url": "https://news.hada.io/topic?id=39375&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-21",
-      "summary": "Gemini의 작업 상태 알림을 통해 다른 사용자의 채팅 제목과 대화 ID 를 실시간으로 받을 수 있었으며, Google 계정이나 상대방의 사용자 ID조차 필요하지 않았음 Google의 알림 서비스…"
+      "title": "Claude, BPE 토크나이저 작성 도중 “안전 분류기가 응답을 막았다”",
+      "url": "https://news.hada.io/topic?id=39467&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-22",
+      "summary": "토크나이저를 만들어 달라는 거의 같은 요청에 Claude Opus 5.6 이 한 번은 구현을 거절하고 다른 한 번은 코드를 제공한 사례가 Hacker News에 올라옴 첫 사용자는 “Write me…"
     },
     {
       "source": "GeekNews",
-      "title": "Ask HN: AI의 미래는 어떨까요?",
-      "url": "https://news.hada.io/topic?id=39374&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-21",
-      "summary": "AI가 이미 모든 소프트웨어 업무 를 매우 잘 해내고 있다고 봄 AI가 수많은 스타트업 까지 집어삼키고 있다고 느낌 이런 상황에서 앞으로의 변화에 대한 현실적인 전망 이 궁금함 앞으로는 무엇이 경쟁…"
+      "title": "sherpa-onnx - 인터넷 없이 기기에서 실행하는 올인원 음성 AI 라이브러리",
+      "url": "https://news.hada.io/topic?id=39466&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-22",
+      "summary": "ONNX Runtime 기반으로 음성 인식부터 합성, 화자 구분까지 오프라인으로 처리하는 크로스 플랫폼 오픈소스 라이브러리 모델에 따라 한국어, 영어, 중국어, 일본어, 프랑스어 등 다양한 언어 를…"
     },
     {
       "source": "GeekNews",
-      "title": "블루베리를 먹으면 인지 기능과 관련된 뇌 영역의 혈류가 증가함",
-      "url": "https://news.hada.io/topic?id=39373&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-21",
-      "summary": "캔자스대 의료센터 임상시험에서 블루베리를 매일 섭취한 고령자는 위약군보다 실행 기능과 인지 조절에 관여하는 전대상피질의 혈류 가 유의하게 증가함 65~89세 성인 60명이 완료한 이중맹검 임상시험 …"
+      "title": "보안 패치만 받으며 ‘안정 버전’을 오래 쓰는 시대가 저물까?",
+      "url": "https://news.hada.io/topic?id=39465&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-22",
+      "summary": "오픈소스에서 발견되는 취약점이 늘면서 한 버전을 오랫동안 유지하며 보안 패치만 받아 쓰는 운영 방식 이 한계에 다다르고 있다는 전망 취약점을 찾는 데는 큰돈이 투입되지만, 수정 사항을 여러 구버전에…"
     }
   ]
 }
