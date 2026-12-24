@@ -1,61 +1,61 @@
 {
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "items": [
     {
       "source": "GeekNews",
-      "title": "Blood - 네이티브 코드와 WebAssembly로 컴파일되는 시스템 프로그래밍 언어",
-      "url": "https://news.hada.io/topic?id=39535&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-23",
-      "summary": "Blood 는 가비지 컬렉터나 수명 매개변수 없이 컴파일 시점에 메모리 소유권을 검사하는 시스템 프로그래밍 언어 함수가 사용하는 파일 시스템이나 시계 같은 서비스를 명시하면 컴파일러가 호출 대상을 …"
+      "title": "Show GN: ACENT Project – GitHub Issues와 Projects를 Linear처럼 쓰는 macOS 네이티브 앱",
+      "url": "https://news.hada.io/topic?id=39589&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-24",
+      "summary": "Linear를 쓰다 보면 유료 비용도 부담이지만, 이슈와 프로젝트 히스토리가 별도 서비스에 쌓여 나중에 구독을 끊을 때 데이터와 맥락이 묶이는 점이 늘 걸렸습니다. 반면 GitHub에는 Issues…"
     },
     {
       "source": "GeekNews",
-      "title": "Vercel tui - TypeScript 터미널 앱을 Node.js 없이 실행할 수 있는 단일 파일로 빌드",
-      "url": "https://news.hada.io/topic?id=39534&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-23",
-      "summary": "Vercel Labs가 만든 터미널 UI 라이브러리로, 개발할 때는 Node.js로 실행하고 배포할 때는 같은 코드를 네이티브 실행 파일로 컴파일 할 수 있음 공식 벤치마크에서 첫 프레임까지 걸린 …"
+      "title": "보안 제보는 제발 그냥 이메일로 보내 주세요",
+      "url": "https://news.hada.io/topic?id=39588&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-24",
+      "summary": "Lobsters 관리자는 보안 문제를 발견하면 별도 플랫폼 가입을 요구하지 말고, 수년 전부터 안내해 온 주소로 이메일을 보내 달라 고 요청함 Kohi Research Collective는 자동 코…"
     },
     {
       "source": "GeekNews",
-      "title": "놓치는 즐거움: 기술 피드는 덜 읽고 내 데이터로 직접 검증하기",
-      "url": "https://news.hada.io/topic?id=39533&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-23",
-      "summary": "기술 블로그 Luminousmen의 Kirill Bobrov는 뒤처질까 봐 새 소식을 빠짐없이 읽다 보면 금세 잊을 정보에 집중력만 빼앗기기 쉽다고 봄 쓸 만해 보이는 소식도 몇 주 뒤까지 사람들이…"
+      "title": "Tell HN: Anthropic이 여러분을 영원히 필요로 하진 않는다",
+      "url": "https://news.hada.io/topic?id=39585&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-24",
+      "summary": "지난 한 주 동안 Anthropic이 최신 5.6 모델을 사전 학습에 사용하는 것을 제한한 데 반발해 많은 이들이 구독을 해지하고 경쟁 서비스로 갈아타며 Anthropic을 압박하려 함 개발자는 현…"
     },
     {
       "source": "GeekNews",
-      "title": "작은 웹사이트를 찾기 어렵다면, 각자의 북마크를 공개하자 (2021)",
-      "url": "https://news.hada.io/topic?id=39532&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-23",
-      "summary": "작은 웹사이트에 방문자가 줄어들면 사이트가 하나둘 사라지고, 그만큼 찾아오는 사람도 더 줄어드는 악순환이 생김 RSS와 Atom 덕분에 블로그는 명맥을 이어가지만, 피드에 의존하면 무엇을 쓰든 블로…"
+      "title": "Tell HN: OpenAI도 모델 성능을 제한하고 있음, Daybreak를 켜도 마찬가지",
+      "url": "https://news.hada.io/topic?id=39584&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-24",
+      "summary": "Anthropic에서 겪은 품질 저하가 OpenAI에도 옮았는지 확인하려고 Daybreak Blue로 크리스마스 테마 미니 CTF 를 테스트해 봄 Daybreak 를 켰는데도 6.1-Sol은 2번 …"
     },
     {
       "source": "GeekNews",
-      "title": "프로그래밍 언어 이론 연구에서 생성형 AI를 어디까지 쓸 것인가",
-      "url": "https://news.hada.io/topic?id=39531&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-23",
-      "summary": "Inria Paris의 Gabriel Scherer는 AI가 어려운 문제를 풀 수 있게 된 지금, 연구 성과를 평가할 때 연구자가 어떤 전문성을 길렀는지 도 따져야 한다고 제안함 연구자가 비용과 편…"
+      "title": "일반 Rust 코드로 최적화된 CUDA보다 18% 더 빠르게",
+      "url": "https://news.hada.io/topic?id=39583&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-24",
+      "summary": "VectorWare가 CPU용 Rust 라이브러리 hyalite 를 수정해 NVIDIA GPU 5종에서 스미스 워터먼 알고리즘의 핵심 검색 구간을 측정한 결과, 최적화된 CUDA 라이브러리 CUDA…"
     },
     {
       "source": "GeekNews",
-      "title": "LLM으로 쓴 제보가 몰리며 치솟는 hyper의 보안 유지 비용",
-      "url": "https://news.hada.io/topic?id=39530&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-23",
-      "summary": "hyper를 10년간 유지보수해 온 seanmonstar는 보안 제보가 급증하고 한 건을 검증하는 데 드는 시간까지 늘어 한 분기 내내 대응에 매달림 예년엔 연간 10건도 안 되던 제보가 2026년…"
+      "title": "Show HN: AI 연구소에 대한 해커뉴스 여론",
+      "url": "https://news.hada.io/topic?id=39582&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-24",
+      "summary": "해커뉴스 댓글에서 AI 연구소에 대한 여론과 개별 모델 평가 를 따로 집계한 결과, 대부분의 연구소는 비판이, 대부분의 모델은 호평이 우세했음 Anthropic의 긍정 댓글 비율에서 부정 댓글 비율…"
     },
     {
       "source": "GeekNews",
-      "title": "웹 콘텐츠에 Liquid Glass 효과를 적용하는 Apple의 비공개 CSS 속성",
-      "url": "https://news.hada.io/topic?id=39529&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-23",
-      "summary": "WebKit에서 iOS 26의 Liquid Glass 효과를 웹 요소에 적용할 수 있는 Apple의 비공개 CSS 속성 -apple-visual-effect 가 발견됨 일반 웹에서는 작동하지 않으며…"
+      "title": "Anthropic의 새 언어 Rattle, 코드 출처를 추적해 보니 70%가 오픈소스에서 왔다",
+      "url": "https://news.hada.io/topic?id=39581&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-24",
+      "summary": "Gary Gitton은 Anthropic의 Rattle 저장소 1,328만 줄 중 70.3% 를 오픈소스 이식분 52.0%와 기존 설계 및 형식 명세를 재구현한 18.3%로 분류 새 컴파일러 아키텍…"
     },
     {
       "source": "GeekNews",
-      "title": "Claude의 사전학습 연구 제한, Anthropic은 사다리를 걷어차고 있나",
-      "url": "https://news.hada.io/article/anthropic-kicking-away-the-ladder?utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-23",
-      "summary": "GPU를 더 살 돈이 없다면, 모델을 더 키우는 게 좋을까요? 아니면 작은 모델에 데이터를 더 많이 학습시키는 게 좋을까요? 2022년 딥마인드 연구진 은 이 질문에 답하려고 언어 모델을 400개 …"
+      "title": "핀란드, 영공 침범이 의심되는 드론 추정 비행체 격추",
+      "url": "https://news.hada.io/topic?id=39580&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-24",
+      "summary": "핀란드 공군이 12월 23일 동부 국경을 넘어온 것으로 보이는 비행체 한 대를 F/A-18 호넷 전투기 로 추적해 중부 Pihtipudas 인근에서 격추함 오전 11시 18분 레이더로 국경 통과를 …"
     }
   ]
 }
