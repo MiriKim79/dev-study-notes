@@ -1,61 +1,61 @@
 {
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "items": [
     {
       "source": "GeekNews",
-      "title": "Show GN: ACENT Project – GitHub Issues와 Projects를 Linear처럼 쓰는 macOS 네이티브 앱",
-      "url": "https://news.hada.io/topic?id=39589&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-24",
-      "summary": "Linear를 쓰다 보면 유료 비용도 부담이지만, 이슈와 프로젝트 히스토리가 별도 서비스에 쌓여 나중에 구독을 끊을 때 데이터와 맥락이 묶이는 점이 늘 걸렸습니다. 반면 GitHub에는 Issues…"
+      "title": "Kyber - PostgreSQL에 Firebase 스타일의 실시간 쿼리 구독 기능을 추가하는 확장",
+      "url": "https://news.hada.io/topic?id=39651&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-25",
+      "summary": "Zod 개발자 Colin McDonnell 이 만든 PostgreSQL 확장으로, SELECT 쿼리를 구독하면 결과의 변경분을 Firebase 스타일의 diff 스트림으로 전달 최초 구독 시 전체 …"
     },
     {
       "source": "GeekNews",
-      "title": "보안 제보는 제발 그냥 이메일로 보내 주세요",
-      "url": "https://news.hada.io/topic?id=39588&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-24",
-      "summary": "Lobsters 관리자는 보안 문제를 발견하면 별도 플랫폼 가입을 요구하지 말고, 수년 전부터 안내해 온 주소로 이메일을 보내 달라 고 요청함 Kohi Research Collective는 자동 코…"
+      "title": "Mirage - 이미지 속 글자와 사물, 사물 간 관계까지 추출하는 22MB 비전 모델",
+      "url": "https://news.hada.io/topic?id=39650&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-25",
+      "summary": "사진 한 장에서 객체의 위치와 윤곽, 글자, 공간 관계 를 함께 읽어 앱이나 다른 언어 모델이 처리할 수 있는 구조화된 데이터로 반환 약 5,130만 개의 파라미터에 Cactus의 2비트 양자화 를…"
     },
     {
       "source": "GeekNews",
-      "title": "Tell HN: Anthropic이 여러분을 영원히 필요로 하진 않는다",
-      "url": "https://news.hada.io/topic?id=39585&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-24",
-      "summary": "지난 한 주 동안 Anthropic이 최신 5.6 모델을 사전 학습에 사용하는 것을 제한한 데 반발해 많은 이들이 구독을 해지하고 경쟁 서비스로 갈아타며 Anthropic을 압박하려 함 개발자는 현…"
+      "title": "Futhark 1.0 출시",
+      "url": "https://news.hada.io/topic?id=39649&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-25",
+      "summary": "Futhark 개발팀이 map 의 반복마다 길이가 다른 배열을 만드는 비균일 중첩 병렬 코드까지 GPU용으로 컴파일 할 수 있는 Futhark 1.0 을 출시함 1.0의 기준은 타입 검사를 통과한 …"
     },
     {
       "source": "GeekNews",
-      "title": "Tell HN: OpenAI도 모델 성능을 제한하고 있음, Daybreak를 켜도 마찬가지",
-      "url": "https://news.hada.io/topic?id=39584&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-24",
-      "summary": "Anthropic에서 겪은 품질 저하가 OpenAI에도 옮았는지 확인하려고 Daybreak Blue로 크리스마스 테마 미니 CTF 를 테스트해 봄 Daybreak 를 켰는데도 6.1-Sol은 2번 …"
+      "title": "여러분과 소중한 분들 모두 즐거운 연휴 보내세요!",
+      "url": "https://news.hada.io/topic?id=39648&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-25",
+      "summary": "종교적인 의미가 있든 없든, 연휴를 즐기며 잠시나마 쉬고 즐기고 돌아볼 시간 을 갖길 바람 올해는 서로 연대감을 더 느낄 수 있도록 누구에게 왜 따뜻한 인사를 전하고 싶은지 함께 나눠 봤으면 함 :…"
     },
     {
       "source": "GeekNews",
-      "title": "일반 Rust 코드로 최적화된 CUDA보다 18% 더 빠르게",
-      "url": "https://news.hada.io/topic?id=39583&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-24",
-      "summary": "VectorWare가 CPU용 Rust 라이브러리 hyalite 를 수정해 NVIDIA GPU 5종에서 스미스 워터먼 알고리즘의 핵심 검색 구간을 측정한 결과, 최적화된 CUDA 라이브러리 CUDA…"
+      "title": "Freefall - 원하는 AI 모델로 음성과 화면을 이용해 컴퓨터를 조작하는 오픈소스 Skydive 대안",
+      "url": "https://news.hada.io/topic?id=39647&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-25",
+      "summary": "OpenAI의 Skydive 처럼 사용자의 화면을 실시간으로 보면서 음성이나 텍스트로 지시한 작업을 대신 수행하는 AI 에이전트 말을 다 끝내기 전에도 작업을 시작 할 수 있도록 음성 인식 중간 결…"
     },
     {
       "source": "GeekNews",
-      "title": "Show HN: AI 연구소에 대한 해커뉴스 여론",
-      "url": "https://news.hada.io/topic?id=39582&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-24",
-      "summary": "해커뉴스 댓글에서 AI 연구소에 대한 여론과 개별 모델 평가 를 따로 집계한 결과, 대부분의 연구소는 비판이, 대부분의 모델은 호평이 우세했음 Anthropic의 긍정 댓글 비율에서 부정 댓글 비율…"
+      "title": "Show GN: jhu.icon - 한글로 검색되는 무료 SVG 아이콘 10,000종 (API·MCP 지원)",
+      "url": "https://news.hada.io/topic?id=39646&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-25",
+      "summary": "한글 이름으로도 검색되는 무료 SVG 아이콘 10,000종을 공개했습니다. 가입·로그인·API 키 없이 https://icon.jhu.kr/ 에서 바로 찾아볼 수 있고, 선형과 채움형을 합쳐 SVG…"
     },
     {
       "source": "GeekNews",
-      "title": "Anthropic의 새 언어 Rattle, 코드 출처를 추적해 보니 70%가 오픈소스에서 왔다",
-      "url": "https://news.hada.io/topic?id=39581&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-24",
-      "summary": "Gary Gitton은 Anthropic의 Rattle 저장소 1,328만 줄 중 70.3% 를 오픈소스 이식분 52.0%와 기존 설계 및 형식 명세를 재구현한 18.3%로 분류 새 컴파일러 아키텍…"
+      "title": "OpenAI, ChatGPT와 Codex에 Sound 도입 - 게임과 영상에 맞춰 효과음·배경음악·대사 생성",
+      "url": "https://news.hada.io/topic?id=39645&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-25",
+      "summary": "OpenAI가 ChatGPT의 Work와 Codex에 텍스트로 효과음, 환경음, 연주곡, 음성 을 생성해 게임·영상·애니메이션에 입히는 기능을 추가함 여러 추론 모델이 오디오 생성 전용 모델 Sou…"
     },
     {
       "source": "GeekNews",
-      "title": "핀란드, 영공 침범이 의심되는 드론 추정 비행체 격추",
-      "url": "https://news.hada.io/topic?id=39580&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "date": "2026-12-24",
-      "summary": "핀란드 공군이 12월 23일 동부 국경을 넘어온 것으로 보이는 비행체 한 대를 F/A-18 호넷 전투기 로 추적해 중부 Pihtipudas 인근에서 격추함 오전 11시 18분 레이더로 국경 통과를 …"
+      "title": "OpenAI Codex와 ChatGPT, Sound 도입 후 MIDI·악보·코드로 작곡해 달라는 요청 거부",
+      "url": "https://news.hada.io/topic?id=39644&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "date": "2026-12-25",
+      "summary": "OpenAI가 12월 23일 사운드 생성 기능 Sound 를 도입한 뒤, Codex와 ChatGPT가 MIDI·악보·코드로 새 곡을 만드는 요청 을 거부한다는 보고가 잇따름 기존 곡을 재현해 달라는…"
     }
   ]
 }
